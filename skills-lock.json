@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "portaly-payment": {
+      "source": "portaly-ai/portaly-skills",
+      "sourceType": "github",
+      "skillPath": "skills/portaly-payment/SKILL.md",
+      "computedHash": "30ce28878919dcabcfd2f3a1431a863e8f1fe0a781c9610b1edbace6ec840416"
+    }
+  }
+}
